@@ -1,0 +1,31 @@
+{
+  "projectId": "pishro-mobile-repair",
+  "projectName": "پیشرو - کلینیک تخصصی موبایل",
+  "projectType": "web-static",
+  "createdAt": "2024-07-29",
+  "managedBy": "Manus AI",
+  "businessInfo": {
+    "name": "پیشرو",
+    "type": "کلینیک تخصصی موبایل",
+    "phone": "0915-670-1151",
+    "address": "نهبندان - پاساژ رضا - طبقه زیرزمین",
+    "city": "نهبندان",
+    "province": "خراسان جنوبی"
+  },
+  "colors": {
+    "primary": "#ff6b00",
+    "secondary": "#ff9500",
+    "dark": "#1a1a1a",
+    "accent": "#0f0f1a"
+  },
+  "services": [
+    "تعمیر برد",
+    "تعویض صفحه نمایش",
+    "تعویض باتری",
+    "بازیابی اطلاعات",
+    "آنلاک و فلش",
+    "تعمیر شارژ"
+  ],
+  "status": "active",
+  "notes": "پروژه دائمی - مدیریت کامل توسط Manus"
+}
